@@ -1,0 +1,54 @@
+{
+  "visit": 2,
+  "visitor_note": {
+    "visit": 1,
+    "t": "2026-12-16T03:55:55.963Z",
+    "type": "note",
+    "bookId": "room-ones-own",
+    "weight": 3,
+    "text": "I keep buying books about slowness and never reading them."
+  },
+  "curation": {
+    "theme": "patient unfolding",
+    "table": [
+      "walden",
+      "idle-thoughts",
+      "pride-prejudice",
+      "meditations"
+    ],
+    "cards": [
+      {
+        "near": "walden",
+        "text": "You’re curious enough to keep buying books about slowness.\nYou need a book you can open anywhere and leave anywhere."
+      }
+    ],
+    "neighbours": [
+      {
+        "a": "frankenstein",
+        "b": "dracula",
+        "shelf": "fiction"
+      },
+      {
+        "a": "art-war",
+        "b": "republic",
+        "shelf": "history"
+      }
+    ],
+    "atmosphere": {
+      "preset": "late-evening",
+      "time": "just after tea"
+    },
+    "effective_visit": 2
+  },
+  "log_entry": {
+    "visit": 2,
+    "noticed": "The visitor noted repeatedly buying books about slowness but not reading them.",
+    "changed": "Placed Walden on the table first as a book of short, reflective pieces to gently invite slow reading. Added Idle Thoughts nearby for similarly digestible content. Added Pride and Prejudice for its engaging, lighter narrative and Meditations for brief philosophical reflections. Curated neighbour pairs to keep popular fiction and strategic history distinct and balanced.",
+    "why": "The visitor's note about repeatedly buying books on slowness yet never finishing them suggests a need for shorter, easily pausable reading material. Walden offers short, self-contained essays about nature and simplicity, indirectly answering this need. Idle Thoughts supports this with light, brief essays. Pride and Prejudice offers an engaging but manageable fiction. Meditations provides brief philosophical insights to read in pieces. This combination encourages slow, thoughtful reading without overwhelm.",
+    "untouched_book_id": "pride-prejudice",
+    "untouched_why": "Pride and Prejudice remains untouched but belongs on the table as a widely appealing, briskly paced novel that rewards intermittent reading and complements reflective works with a narrative.",
+    "deliberately_not": "Did not include the previously browsed Sea of Tranquility or Creative Act as quick browsing indicated no real interest, and they do not fit the need for short, pausable reading.",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "signal_count": 4
+  }
+}

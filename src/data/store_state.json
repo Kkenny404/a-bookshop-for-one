@@ -1,0 +1,407 @@
+{
+  "visit": 1,
+  "permanent": [
+    "room-ones-own",
+    "leaves-grass"
+  ],
+  "stock": [
+    {
+      "bookId": "jane-eyre",
+      "shelf": "fiction",
+      "slot": 0,
+      "added_visit": 1
+    },
+    {
+      "bookId": "frankenstein",
+      "shelf": "fiction",
+      "slot": 1,
+      "added_visit": 1
+    },
+    {
+      "bookId": "dracula",
+      "shelf": "fiction",
+      "slot": 2,
+      "added_visit": 1
+    },
+    {
+      "bookId": "pride-prejudice",
+      "shelf": "fiction",
+      "slot": 3,
+      "added_visit": 1
+    },
+    {
+      "bookId": "meditations",
+      "shelf": "history",
+      "slot": 0,
+      "added_visit": 1
+    },
+    {
+      "bookId": "republic",
+      "shelf": "history",
+      "slot": 1,
+      "added_visit": 1
+    },
+    {
+      "bookId": "art-war",
+      "shelf": "history",
+      "slot": 2,
+      "added_visit": 1
+    },
+    {
+      "bookId": "history-herodotus",
+      "shelf": "history",
+      "slot": 3,
+      "added_visit": 1
+    },
+    {
+      "bookId": "walden",
+      "shelf": "nature",
+      "slot": 0,
+      "added_visit": 1
+    },
+    {
+      "bookId": "origin-species",
+      "shelf": "nature",
+      "slot": 1,
+      "added_visit": 1
+    },
+    {
+      "bookId": "silent-spring",
+      "shelf": "nature",
+      "slot": 2,
+      "added_visit": 1
+    },
+    {
+      "bookId": "mushroom",
+      "shelf": "nature",
+      "slot": 3,
+      "added_visit": 1
+    },
+    {
+      "bookId": "ways-seeing",
+      "shelf": "art",
+      "slot": 0,
+      "added_visit": 1
+    },
+    {
+      "bookId": "story-art",
+      "shelf": "art",
+      "slot": 1,
+      "added_visit": 1
+    },
+    {
+      "bookId": "steal-artist",
+      "shelf": "art",
+      "slot": 2,
+      "added_visit": 1
+    },
+    {
+      "bookId": "art-spirit",
+      "shelf": "art",
+      "slot": 3,
+      "added_visit": 1
+    },
+    {
+      "bookId": "yellow-wallpaper",
+      "shelf": "fiction",
+      "slot": 4,
+      "added_visit": 1
+    },
+    {
+      "bookId": "turn-screw",
+      "shelf": "fiction",
+      "slot": 5,
+      "added_visit": 1
+    },
+    {
+      "bookId": "moonstone",
+      "shelf": "fiction",
+      "slot": 6,
+      "added_visit": 1
+    },
+    {
+      "bookId": "hound-baskervilles",
+      "shelf": "fiction",
+      "slot": 7,
+      "added_visit": 1
+    },
+    {
+      "bookId": "woman-white",
+      "shelf": "fiction",
+      "slot": 8,
+      "added_visit": 1
+    },
+    {
+      "bookId": "secret-adversary",
+      "shelf": "fiction",
+      "slot": 9,
+      "added_visit": 1
+    },
+    {
+      "bookId": "essays",
+      "shelf": "history",
+      "slot": 4,
+      "added_visit": 1
+    },
+    {
+      "bookId": "ethics",
+      "shelf": "history",
+      "slot": 5,
+      "added_visit": 1
+    },
+    {
+      "bookId": "dictionary",
+      "shelf": "history",
+      "slot": 6,
+      "added_visit": 1
+    },
+    {
+      "bookId": "style-manual",
+      "shelf": "history",
+      "slot": 7,
+      "added_visit": 1
+    },
+    {
+      "bookId": "paper-sizes",
+      "shelf": "history",
+      "slot": 8,
+      "added_visit": 1
+    },
+    {
+      "bookId": "receipt-ledger",
+      "shelf": "history",
+      "slot": 9,
+      "added_visit": 1
+    },
+    {
+      "bookId": "moby-dick",
+      "shelf": "nature",
+      "slot": 4,
+      "added_visit": 1
+    },
+    {
+      "bookId": "journey-center-earth",
+      "shelf": "nature",
+      "slot": 5,
+      "added_visit": 1
+    },
+    {
+      "bookId": "sea-wolf",
+      "shelf": "nature",
+      "slot": 6,
+      "added_visit": 1
+    },
+    {
+      "bookId": "atlas-pocket",
+      "shelf": "nature",
+      "slot": 7,
+      "added_visit": 1
+    },
+    {
+      "bookId": "insect-architecture",
+      "shelf": "nature",
+      "slot": 8,
+      "added_visit": 1
+    },
+    {
+      "bookId": "mosses-manual",
+      "shelf": "nature",
+      "slot": 9,
+      "added_visit": 1
+    },
+    {
+      "bookId": "rossetti-poems",
+      "shelf": "art",
+      "slot": 4,
+      "added_visit": 1
+    },
+    {
+      "bookId": "selected-poems",
+      "shelf": "art",
+      "slot": 5,
+      "added_visit": 1
+    },
+    {
+      "bookId": "rime-mariner",
+      "shelf": "art",
+      "slot": 6,
+      "added_visit": 1
+    },
+    {
+      "bookId": "letter-book",
+      "shelf": "art",
+      "slot": 7,
+      "added_visit": 1
+    },
+    {
+      "bookId": "essays-elias",
+      "shelf": "art",
+      "slot": 8,
+      "added_visit": 1
+    },
+    {
+      "bookId": "idle-thoughts",
+      "shelf": "art",
+      "slot": 9,
+      "added_visit": 1
+    },
+    {
+      "bookId": "small-things",
+      "shelf": "art",
+      "slot": 10,
+      "added_visit": 1
+    },
+    {
+      "bookId": "sea-of-tranquility",
+      "shelf": "fiction",
+      "slot": 10,
+      "added_visit": 1
+    },
+    {
+      "bookId": "creative-act",
+      "shelf": "art",
+      "slot": 11,
+      "added_visit": 1
+    }
+  ],
+  "curation": {
+    "theme": "patient unfolding",
+    "table": [
+      "walden",
+      "idle-thoughts",
+      "pride-prejudice",
+      "meditations"
+    ],
+    "cards": [
+      {
+        "near": "walden",
+        "text": "You’re curious enough to keep buying books about slowness.\nYou need a book you can open anywhere and leave anywhere."
+      }
+    ],
+    "neighbours": [
+      {
+        "a": "frankenstein",
+        "b": "dracula",
+        "shelf": "fiction"
+      },
+      {
+        "a": "art-war",
+        "b": "republic",
+        "shelf": "history"
+      }
+    ],
+    "atmosphere": {
+      "preset": "late-evening",
+      "time": "just after tea"
+    },
+    "effective_visit": 2
+  },
+  "signals": [
+    {
+      "visit": 1,
+      "t": "2026-12-16T03:55:32.297Z",
+      "type": "pick_up",
+      "bookId": "sea-of-tranquility",
+      "weight": 1
+    },
+    {
+      "visit": 1,
+      "t": "2026-12-16T03:55:35.271Z",
+      "type": "put_back",
+      "bookId": "sea-of-tranquility",
+      "weight": 1
+    },
+    {
+      "visit": 1,
+      "t": "2026-12-16T03:55:36.229Z",
+      "type": "pick_up",
+      "bookId": "dracula",
+      "weight": 1
+    },
+    {
+      "visit": 1,
+      "t": "2026-12-16T03:55:38.138Z",
+      "type": "put_back",
+      "bookId": "dracula",
+      "weight": 1
+    },
+    {
+      "visit": 1,
+      "t": "2026-12-16T03:55:42.379Z",
+      "type": "pick_up",
+      "bookId": "creative-act",
+      "weight": 1
+    },
+    {
+      "visit": 1,
+      "t": "2026-12-16T03:55:45.136Z",
+      "type": "put_back",
+      "bookId": "creative-act",
+      "weight": 1
+    },
+    {
+      "visit": 1,
+      "t": "2026-12-16T03:55:55.963Z",
+      "type": "note",
+      "bookId": "room-ones-own",
+      "weight": 3,
+      "text": "I keep buying books about slowness and never reading them."
+    },
+    {
+      "visit": 2,
+      "t": "2026-12-16T03:56:17.599Z",
+      "type": "pick_up",
+      "bookId": "idle-thoughts",
+      "weight": 1
+    },
+    {
+      "visit": 2,
+      "t": "2026-12-16T03:56:19.546Z",
+      "type": "put_back",
+      "bookId": "idle-thoughts",
+      "weight": 1
+    },
+    {
+      "visit": 2,
+      "t": "2026-12-16T03:56:20.795Z",
+      "type": "pick_up",
+      "bookId": "meditations",
+      "weight": 1
+    },
+    {
+      "visit": 2,
+      "t": "2026-12-16T03:56:24.497Z",
+      "type": "put_back",
+      "bookId": "meditations",
+      "weight": 1
+    },
+    {
+      "visit": 2,
+      "t": "2026-12-16T03:56:25.837Z",
+      "type": "pick_up",
+      "bookId": "walden",
+      "weight": 1
+    },
+    {
+      "visit": 2,
+      "t": "2026-12-16T03:56:30.061Z",
+      "type": "put_back",
+      "bookId": "walden",
+      "weight": 1
+    }
+  ],
+  "log": [
+    {
+      "visit": 2,
+      "noticed": "The visitor noted repeatedly buying books about slowness but not reading them.",
+      "changed": "Placed Walden on the table first as a book of short, reflective pieces to gently invite slow reading. Added Idle Thoughts nearby for similarly digestible content. Added Pride and Prejudice for its engaging, lighter narrative and Meditations for brief philosophical reflections. Curated neighbour pairs to keep popular fiction and strategic history distinct and balanced.",
+      "why": "The visitor's note about repeatedly buying books on slowness yet never finishing them suggests a need for shorter, easily pausable reading material. Walden offers short, self-contained essays about nature and simplicity, indirectly answering this need. Idle Thoughts supports this with light, brief essays. Pride and Prejudice offers an engaging but manageable fiction. Meditations provides brief philosophical insights to read in pieces. This combination encourages slow, thoughtful reading without overwhelm.",
+      "untouched_book_id": "pride-prejudice",
+      "untouched_why": "Pride and Prejudice remains untouched but belongs on the table as a widely appealing, briskly paced novel that rewards intermittent reading and complements reflective works with a narrative.",
+      "deliberately_not": "Did not include the previously browsed Sea of Tranquility or Creative Act as quick browsing indicated no real interest, and they do not fit the need for short, pausable reading.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "signal_count": 4
+    }
+  ],
+  "lastCuratedSignalIndex": 13
+}

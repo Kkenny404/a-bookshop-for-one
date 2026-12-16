@@ -1,0 +1,457 @@
+[
+  {
+    "id": "jane-eyre",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 0,
+    "blurb": "An orphan becomes a governess at Thornfield, where affection and a locked room test the terms of her independence."
+  },
+  {
+    "id": "frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 1,
+    "blurb": "A scientist gives life to a creature and abandons him, setting both on a pursuit across Europe."
+  },
+  {
+    "id": "dracula",
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 2,
+    "blurb": "Letters and journals piece together the passage of a count from Transylvania to England, and the lives he unsettles."
+  },
+  {
+    "id": "pride-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 3,
+    "blurb": "Elizabeth Bennet and Mr Darcy reconsider their first impressions amid family pressures, courtship, and questions of money."
+  },
+  {
+    "id": "meditations",
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "category": "History",
+    "shelf": "history",
+    "slot": 0,
+    "blurb": "A Roman emperor writes private reminders about attention, duty, and how to meet the things he cannot control."
+  },
+  {
+    "id": "republic",
+    "title": "The Republic",
+    "author": "Plato",
+    "category": "History",
+    "shelf": "history",
+    "slot": 1,
+    "blurb": "Socrates and his companions imagine a city as they ask what justice looks like in a person."
+  },
+  {
+    "id": "art-war",
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "category": "History",
+    "shelf": "history",
+    "slot": 2,
+    "blurb": "Short reflections on terrain, timing, and deception from an early Chinese treatise on strategy."
+  },
+  {
+    "id": "history-herodotus",
+    "title": "The Histories",
+    "author": "Herodotus",
+    "category": "History",
+    "shelf": "history",
+    "slot": 3,
+    "blurb": "Herodotus follows the Persian Wars through journeys, local traditions, and rival accounts of the past."
+  },
+  {
+    "id": "walden",
+    "title": "Walden",
+    "author": "Henry David Thoreau",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 0,
+    "blurb": "At a pond in Massachusetts, Thoreau watches the seasons and tests how much a life needs."
+  },
+  {
+    "id": "origin-species",
+    "title": "On the Origin of Species",
+    "author": "Charles Darwin",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 1,
+    "blurb": "Darwin traces how small inherited differences, preserved over generations, can give rise to new forms of life."
+  },
+  {
+    "id": "silent-spring",
+    "title": "Silent Spring",
+    "author": "Rachel Carson",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 2,
+    "blurb": "Rachel Carson follows the effects of pesticides through soil, water, wildlife, and the places people call home."
+  },
+  {
+    "id": "mushroom",
+    "title": "The Mushroom at the End of the World",
+    "author": "Anna Lowenhaupt Tsing",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 3,
+    "blurb": "Following the matsutake mushroom, Anna Tsing considers how people and forests live among the ruins of industry."
+  },
+  {
+    "id": "ways-seeing",
+    "title": "Ways of Seeing",
+    "author": "John Berger",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 0,
+    "blurb": "John Berger asks how ownership, reproduction, and habit shape what we see when we look at images."
+  },
+  {
+    "id": "story-art",
+    "title": "The Story of Art",
+    "author": "E. H. Gombrich",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 1,
+    "blurb": "Gombrich follows the changing problems artists have set themselves, from early image making to modern painting."
+  },
+  {
+    "id": "steal-artist",
+    "title": "Steal Like an Artist",
+    "author": "Austin Kleon",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 2,
+    "blurb": "Austin Kleon considers how collecting influences, borrowing openly, and making things in public can shape a practice."
+  },
+  {
+    "id": "art-spirit",
+    "title": "The Art Spirit",
+    "author": "Robert Henri",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 3,
+    "blurb": "Robert Henri writes to students about looking closely and trusting what they notice when they paint."
+  },
+  {
+    "id": "room-ones-own",
+    "title": "A Room of One’s Own",
+    "author": "Virginia Woolf",
+    "category": "Personal library",
+    "shelf": "permanent",
+    "slot": 0,
+    "blurb": "Virginia Woolf considers what money, time, and a private room make possible for a woman who writes."
+  },
+  {
+    "id": "leaves-grass",
+    "title": "Leaves of Grass",
+    "author": "Walt Whitman",
+    "category": "Personal library",
+    "shelf": "permanent",
+    "slot": 1,
+    "blurb": "Whitman turns to streets, bodies, grass, and strangers in poems that make room for an expansive American self."
+  },
+  {
+    "id": "yellow-wallpaper",
+    "title": "The Yellow Wallpaper",
+    "author": "Charlotte Perkins Gilman",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 4,
+    "spineOnly": true,
+    "materialPalette": "ochre",
+    "blurb": "A woman confined to a nursery begins to see a figure moving behind its wallpaper."
+  },
+  {
+    "id": "turn-screw",
+    "title": "The Turn of the Screw",
+    "author": "Henry James",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 5,
+    "spineOnly": true,
+    "materialPalette": "charcoal",
+    "blurb": "A governess at an isolated estate struggles to understand what two children can see."
+  },
+  {
+    "id": "moonstone",
+    "title": "The Moonstone",
+    "author": "Wilkie Collins",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 6,
+    "spineOnly": true,
+    "materialPalette": "indigo",
+    "blurb": "A stolen diamond passes through a country house, reconstructed through the testimony of its inhabitants."
+  },
+  {
+    "id": "hound-baskervilles",
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 7,
+    "spineOnly": true,
+    "materialPalette": "forest",
+    "blurb": "Holmes and Watson investigate a family curse and a death on the Devon moors."
+  },
+  {
+    "id": "woman-white",
+    "title": "The Woman in White",
+    "author": "Wilkie Collins",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 8,
+    "spineOnly": true,
+    "materialPalette": "parchment",
+    "blurb": "A chance encounter on a road leads a drawing teacher into a conspiracy over identity and inheritance."
+  },
+  {
+    "id": "secret-adversary",
+    "title": "The Secret Adversary",
+    "author": "Agatha Christie",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 9,
+    "spineOnly": true,
+    "materialPalette": "teal",
+    "blurb": "Two young friends seek work and find themselves pursuing a missing woman and a wartime document."
+  },
+  {
+    "id": "essays",
+    "title": "Essays",
+    "author": "Montaigne",
+    "category": "History",
+    "shelf": "history",
+    "slot": 4,
+    "spineOnly": true,
+    "materialPalette": "ochre",
+    "blurb": "Montaigne moves from ordinary habits to friendship and mortality, testing his opinions against his own life."
+  },
+  {
+    "id": "ethics",
+    "title": "Ethics",
+    "author": "Spinoza",
+    "category": "History",
+    "shelf": "history",
+    "slot": 5,
+    "spineOnly": true,
+    "materialPalette": "teal",
+    "blurb": "Spinoza builds an account of emotion, freedom, and nature through definitions and propositions."
+  },
+  {
+    "id": "dictionary",
+    "title": "Pocket Dictionary",
+    "author": "Oxford",
+    "category": "History",
+    "shelf": "history",
+    "slot": 6,
+    "spineOnly": true,
+    "materialPalette": "oxblood",
+    "blurb": "A compact reference for checking a word, following its meanings, and returning to the page."
+  },
+  {
+    "id": "style-manual",
+    "title": "Style Manual",
+    "author": "Hart",
+    "category": "History",
+    "shelf": "history",
+    "slot": 7,
+    "spineOnly": true,
+    "materialPalette": "charcoal",
+    "blurb": "A working reference for the small decisions that make edited prose consistent."
+  },
+  {
+    "id": "paper-sizes",
+    "title": "Paper Sizes",
+    "author": "Bureau Atlas",
+    "category": "History",
+    "shelf": "history",
+    "slot": 8,
+    "spineOnly": true,
+    "materialPalette": "parchment",
+    "blurb": "A reference for the dimensions and proportions behind the sheets we fold, print, and bind."
+  },
+  {
+    "id": "receipt-ledger",
+    "title": "Receipt Ledger",
+    "author": "Mason & Co.",
+    "category": "History",
+    "shelf": "history",
+    "slot": 9,
+    "spineOnly": true,
+    "materialPalette": "charcoal",
+    "blurb": "A shop ledger for keeping receipts and making the ordinary work of a day traceable."
+  },
+  {
+    "id": "moby-dick",
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 4,
+    "spineOnly": true,
+    "materialPalette": "charcoal",
+    "blurb": "A sailor joins a whaling expedition led by a captain intent on finding one white whale."
+  },
+  {
+    "id": "journey-center-earth",
+    "title": "Journey to the Center of the Earth",
+    "author": "Jules Verne",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 5,
+    "spineOnly": true,
+    "materialPalette": "forest",
+    "blurb": "A coded manuscript sends a professor and his nephew into the passages beneath an Icelandic volcano."
+  },
+  {
+    "id": "sea-wolf",
+    "title": "The Sea Wolf",
+    "author": "Jack London",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 6,
+    "spineOnly": true,
+    "materialPalette": "indigo",
+    "blurb": "A literary critic survives a shipwreck and finds himself aboard a schooner commanded by Wolf Larsen."
+  },
+  {
+    "id": "atlas-pocket",
+    "title": "Pocket Atlas",
+    "author": "Bartholomew",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 7,
+    "spineOnly": true,
+    "materialPalette": "parchment",
+    "blurb": "A compact collection of maps for following coastlines, borders, and routes from one page to the next."
+  },
+  {
+    "id": "insect-architecture",
+    "title": "Insect Architecture",
+    "author": "James Rennie",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 8,
+    "spineOnly": true,
+    "materialPalette": "ochre",
+    "blurb": "A naturalist describes the nests, shelters, and structures insects build from the materials around them."
+  },
+  {
+    "id": "mosses-manual",
+    "title": "Manual of Mosses",
+    "author": "E. A. Armitage",
+    "category": "Nature",
+    "shelf": "nature",
+    "slot": 9,
+    "spineOnly": true,
+    "materialPalette": "charcoal",
+    "blurb": "A field companion for noticing the small differences that help distinguish one moss from another."
+  },
+  {
+    "id": "rossetti-poems",
+    "title": "Rossetti Poems",
+    "author": "Christina Rossetti",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 4,
+    "spineOnly": true,
+    "materialPalette": "aubergine",
+    "blurb": "Rossetti writes about desire, devotion, and loss through songs, riddles, and familiar objects."
+  },
+  {
+    "id": "selected-poems",
+    "title": "Selected Poems",
+    "author": "Emily Dickinson",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 5,
+    "spineOnly": true,
+    "materialPalette": "parchment",
+    "blurb": "Dickinson turns toward birds, rooms, ordinary words, and death in poems that make short lines hold large thoughts."
+  },
+  {
+    "id": "rime-mariner",
+    "title": "Rime of the Ancient Mariner",
+    "author": "S. T. Coleridge",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 6,
+    "spineOnly": true,
+    "materialPalette": "indigo",
+    "blurb": "An old sailor stops a wedding guest to tell of a voyage altered by one impulsive act."
+  },
+  {
+    "id": "letter-book",
+    "title": "Letter Book",
+    "author": "A. Lin",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 7,
+    "spineOnly": true,
+    "materialPalette": "indigo",
+    "blurb": "A small volume for the practice of writing letters and attending to the person who will read them."
+  },
+  {
+    "id": "essays-elias",
+    "title": "Essays of Elia",
+    "author": "Charles Lamb",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 8,
+    "spineOnly": true,
+    "materialPalette": "oxblood",
+    "blurb": "Lamb revisits childhood, city life, and familiar rituals through the voice of Elia."
+  },
+  {
+    "id": "idle-thoughts",
+    "title": "Idle Thoughts",
+    "author": "Jerome K. Jerome",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 9,
+    "spineOnly": true,
+    "materialPalette": "teal",
+    "blurb": "Jerome dwells on ordinary moods and habits in a collection of wry personal essays."
+  },
+  {
+    "id": "small-things",
+    "title": "Small Things",
+    "author": "L. Hunt",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 10,
+    "spineOnly": true,
+    "materialPalette": "aubergine",
+    "blurb": "A volume for paying closer attention to the ordinary things that rarely ask for it."
+  },
+  {
+    "id": "sea-of-tranquility",
+    "title": "Sea of Tranquility",
+    "author": "Emily St. John Mandel",
+    "category": "Fiction",
+    "shelf": "fiction",
+    "slot": 10,
+    "blurb": "A recurring sound links a traveller, a novelist, and an investigator across centuries, from a forest to lunar colonies."
+  },
+  {
+    "id": "creative-act",
+    "title": "The Creative Act",
+    "author": "Rick Rubin",
+    "category": "Art",
+    "shelf": "art",
+    "slot": 11,
+    "blurb": "A record producer reflects on the ordinary habits of attention that make it possible to begin and keep making things."
+  }
+]
